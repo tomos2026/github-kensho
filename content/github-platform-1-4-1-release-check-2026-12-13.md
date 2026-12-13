@@ -9,4 +9,4 @@ tomos_github_document_id: 5fc1b3ce-94df-493c-885a-366f3411f37b
 
 管理機能1.4.1の本番動作確認用の下書きです。
 
-検証ステップ: 作成。
+検証ステップ: Tomos Writeから同じ下書きを更新。
